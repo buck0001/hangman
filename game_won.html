@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+
+
+
+{%block title%}
+
+{%endblock%}
+
+
+
+
+
+{%block body%}
+
+
+<html>
+<body >
+    <div class="position-relative overflow-hidden p-3 p-md-5 m-md-3 text-center bg-dark" style="color:white">
+<h1>YOU WIN!!</h1>
+
+
+ 
+<h3> The word was , {{secret_word}}</h3>
+<br>
+<br>
+ <br>
+<img src="/static/WIN.gif" alt="r" width="300" height="300">
+<br>
+<br>
+<a <button class="btn btn-primary" " href="{{url_for('game')}}" > Play again </button> </a>
+
+</div>
+</body>
+</html> 
+{%endblock%}

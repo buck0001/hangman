@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+
+
+
+{%block title%}
+
+{%endblock%}
+
+
+{%block body%}
+<body>
+    <a style="position:absolute ;" <button/button>/button>class="btn btn-primary" href="{{url_for('home')}}" > Home </button> </a>
+    <div class="position-relative overflow-hidden p-3 p-md-5 m-md-3 text-center bg-dark" style="color:white">
+
+<h1>ENJOY!!</h1>
+<img style="float:left ;" class="img" src={{tries}} alt="j" width="300" height="300">
+
+<div style="font-size: 40px;color: rgb(221, 221, 122);">
+{% for i in to_display %}
+    <span> {{i}} </span>
+{% endfor %}
+</div>
+
+<form action="{{ url_for('add_char') }}" method=post>
+ <div>
+ <label style="text-decoration:wavy ;color: rgb(34, 107, 202);font-family:Arial, Helvetica, sans-serif" ;" >Select a letter:</label>
+ 
+ </div>
+
+ {% for i in word_set %}
+ 
+    <span   style="text-transform:lowercase;font-size:40px;font-family:'Times New Roman', Times, serif;color:rgb(157, 194, 228)" ><button  class="btn btn-primary" name="letter"  value="{{i}}" >{{i}}</button></span>
+ {% endfor %}</div>
+ 
+</form>
+
+
+
+</html></div></body>
+ {%endblock%}
